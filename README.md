@@ -17,10 +17,9 @@
 
 ## Get started
 
-**1.21.19 prerelease:** The scanner recognizes Discord's Featured and Rewards
-quest feed, including sectioned quest cards. The installer remains a candidate
-until the required live scanner checks pass; automatic updates stay on 1.21.17.
-Check quest credit in Discord; the extra time does not guarantee server credit.
+**1.21.19:** The scanner recognizes Discord's Featured and Rewards quest feed,
+including sectioned quest cards. Live scanner and queue checks for this exact
+installer remain unverified. Check quest credit in Discord.
 
 1. **[Download the latest installer](https://github.com/JPEG111/orbs-release/releases/latest)** and install Orbs. No Python required.
 2. **Open Discord**, then choose your Discord client and language in Orbs setup.
