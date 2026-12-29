@@ -17,9 +17,9 @@
 
 ## Get started
 
-**1.21.20:** Fixes a Windows startup crash in the settings view. Includes the
-Featured and Rewards scanner changes from 1.21.19. Live Discord scan and queue
-checks for this exact installer remain unverified. Check quest credit in Discord.
+**1.21.21:** Improves scanner recovery, protects saved queues and progress from
+failed writes, and makes paused scans review only. [Read the release notes](RELEASE_NOTES_1.21.21.md).
+Live Discord scanning and quest credit for this exact installer remain unverified.
 
 1. **[Download the latest installer](https://github.com/JPEG111/orbs-release/releases/latest)** and install Orbs. No Python required.
 2. **Open Discord**, then choose your Discord client and language in Orbs setup.
