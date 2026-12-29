@@ -17,8 +17,8 @@
 
 ## Get started
 
-**1.21.21:** Improves scanner recovery, protects saved queues and progress from
-failed writes, and makes paused scans review only. [Read the release notes](RELEASE_NOTES_1.21.21.md).
+**1.21.22:** Fixes Scan & start after a paused queue by backing up the paused
+session and replacing the queue after a verified scan. [Read the release notes](RELEASE_NOTES_1.21.22.md).
 Live Discord scanning and quest credit for this exact installer remain unverified.
 
 1. **[Download the latest installer](https://github.com/JPEG111/orbs-release/releases/latest)** and install Orbs. No Python required.
