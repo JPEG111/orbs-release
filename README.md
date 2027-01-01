@@ -1,77 +1,91 @@
-<p align="center">
-  <img src="orbs.png" width="96" alt="Orbs">
-</p>
+![Orbs for Windows 10 and 11. Your queue, at a glance.](media/orbs.svg)
 
-<h1 align="center">Orbs</h1>
+<a id="orbs"></a>
+<a id="get-started"></a>
 
-<p align="center">
-  Simulate supported Discord game activity. Build a queue. Get your time back.
-</p>
+# Get started with Orbs
 
-<p align="center">
-  <a href="https://github.com/JPEG111/orbs-release/releases/latest">
-    <img src="https://img.shields.io/badge/download-latest-e52e3d?style=for-the-badge" alt="Download Orbs">
-  </a>
-  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-2b2b33?style=for-the-badge" alt="Windows 10/11">
-</p>
+Orbs is a Windows app for organizing a queue of games and simulating game activity in Discord. You can review entries, change their order and see how much time remains. The interface is available in **English** and **العربية**.
 
-## Get started
+> [!WARNING]
+> Simulated activity may violate Discord's rules and put your account at risk. Review the rules that apply to you before using Orbs. Game support and quest credit are never guaranteed. The live Discord scan and quest credit were **not verified** for [version 1.21.22](RELEASE_NOTES_1.21.22.md).
 
-**1.21.22:** Fixes Scan & start after a paused queue by backing up the paused
-session and replacing the queue after a verified scan. [Read the release notes](RELEASE_NOTES_1.21.22.md).
-Live Discord scanning and quest credit for this exact installer remain unverified.
+**[Get the latest Windows installer ↓](https://github.com/JPEG111/orbs-release/releases/latest)** &nbsp; · &nbsp; [Check your download](#check-your-download) &nbsp; · &nbsp; [Paused queues](#paused-queues) &nbsp; · &nbsp; [Help](#need-help)
 
-1. **[Download the latest installer](https://github.com/JPEG111/orbs-release/releases/latest)** and install Orbs. No Python required.
-2. **Open Discord**, then choose your Discord client and language in Orbs setup.
-3. **Click Scan & start** on Home or in Library.
+## Check your download
 
-Scan & start accepts supported desktop play quests, selects Desktop, builds a
-queue using the remaining quest time, and starts it. Keep Discord's interface
-in **English** while scanning, and leave its window open without navigating or scrolling.
+1. Open the **[latest release](https://github.com/JPEG111/orbs-release/releases/latest)**. Under **Assets**, choose the file that starts with `Orbs_Setup_` and ends with `.exe`. You can skip the source archives. No separate Python installation is needed.
+2. Check the version and fingerprint for the installer you downloaded. The steps below show where to find them.
+3. The installer is **unsigned** and requires administrator approval. If Windows blocks it or you see an unexpected warning, stop and keep Windows protections on.
 
-Want manual control? Turn off **One-click scan & start** in Settings. Use
-**Library → Discover** to find games, then adjust times and order in **Queue**.
+<details>
+<summary><b>How to compare the file with the release</b></summary>
 
-## Make it yours
+In File Explorer, open the download folder. Right-click a blank area and choose **Open in Terminal**. In PowerShell, run the following command using the exact name of the file you downloaded.
 
-- **English / العربية** — choose at first launch or change it in Settings.
-- **Automatic mode** — optional launch, scan and queue start at Windows sign-in,
-  with a startup delay and cancellation control.
-- **Editable queues** — change play times and order. Completed games advance;
-  interrupted games keep their remaining time for retry.
-- **Local progress** — estimated Orbs, time saved and an animated rank ladder.
+```powershell
+Get-FileHash -Algorithm SHA256 .\Orbs_Setup_1.21.22.exe
+```
 
-All setup choices remain available in **Settings**.
+Compare all 64 characters of the result with the SHA-256 digest beside that file on its [release page](https://github.com/JPEG111/orbs-release/releases/latest). Capitalization can differ.
+
+For **Orbs_Setup_1.21.22.exe only**, the expected result is
+
+```text
+56a6f1f1fd957387e6b306b0416d7c8f4ef1312487385617f1115d1aa4f95d76
+```
+
+Each version has a different fingerprint. If you cannot match the file to its release, do not open it. A match checks the contents against the published file. It does not verify the publisher.
+
+</details>
+
+<a id="make-it-yours"></a>
+
+## First launch
+
+Open Orbs and choose your language and Discord client. You can change both later in **Settings**.
+
+**For review only**, switch off **One-click scan & start** and leave automatic startup off. In **Library → Discover**, review the games Orbs recognizes. In **Queue**, check the order and remaining times.
+
+| Control | What it does |
+|---|---|
+| **Library** | Shows discovered games. Ambiguous or unsupported entries stay available for review. |
+| **Queue** | Lets you edit times and order. Interrupted entries retain their remaining time. |
+| **Scan & start** | Can accept supported desktop play quests, select Desktop and start a new queue. This can replace an existing paused queue. |
+| **Automatic mode** | Can launch Orbs, scan and start a queue at Windows sign-in. This setting is optional and includes a delay and cancellation control. |
+
+The scanner expects an **English Discord interface**, even when Orbs is in Arabic. Save unfinished Discord edits first. A scan can navigate away from settings. Keep the Discord window open and avoid scrolling or navigating while it reads the page.
+
+## Paused queues
+
+Version **1.21.22** changed how Orbs handles a scan when a queue is already paused.
+
+| What happened | What happens to your paused queue |
+|---|---|
+| You run a review scan with **One-click scan & start** off | The existing queue stays paused. |
+| The scan fails or returns incomplete results | Orbs keeps the paused session and queue. |
+| **Scan & start** verifies eligible results | Orbs backs up the paused session, replaces the queue and starts the new one. |
+
+If you want to keep the current order, use review mode. [Read the 1.21.22 change notes](RELEASE_NOTES_1.21.22.md) for what was tested.
 
 ## Updates & saved data
 
-Orbs checks for updates when opened and every six hours. Installation waits for
-active queues and scans to finish; Windows may ask for administrator approval.
-You can also use **Settings → Check for updates**.
-
-Updates and reinstalls keep your saved queue and preferences. Closing the window
-keeps Orbs running in the system tray; use the tray menu to quit.
+- **Updates.** Orbs checks when it opens and every six hours. You can also use **Settings → Check for updates**. Installation waits for active queues and scans to finish.
+- **Your data.** Updates and reinstalls are designed to retain your saved queue and preferences. Orbs estimates rewards and time saved locally. Check actual progress in Discord.
+- **Closing Orbs.** Closing the window leaves the app in the system tray. To exit completely, choose **Quit Orbs** from the tray menu or Settings.
 
 ## Before you use it
 
-Game support and quest credit are **not guaranteed**. Check progress in Discord.
-Videos, in-Discord activities and reward claiming are not automated. Ambiguous
-or unsupported quests stay available for review.
+Orbs does not automate videos, in-Discord activities or reward claims. It does not use your account token or patch the Discord client. It is independent of Discord and provided without warranty.
 
-Simulated activity may violate Discord's rules and put your account at risk.
-Orbs is independent of Discord and provided without warranty. It does not use
-your account token or patch the Discord client.
+<a id="scanner-resilience--12111"></a>
 
 ## Need help?
 
-If a scan fails, check the selected client and English Discord interface, then
-open **All Quests** and retry. Diagnostics are available in **Settings → Open logs**.
-Scanning waits through common loading states and can leave recognized settings;
-finish any unsaved Discord edits first. The cursor may stay still during a scan.
-The installer is unsigned, so Windows may show a SmartScreen warning.
+**A scan did not finish.** Check the selected client, interface language and whether the Quests page has finished loading. Leave the existing queue intact while reviewing the issue.
 
-<a id="scanner-resilience--12111"></a>
-[Release notes & previous versions](https://github.com/JPEG111/orbs-release/releases)
-· Built by [Skandar](https://github.com/JPEG111)
+**The queue or settings look wrong.** Open **Settings → Open logs** and make a note of your version and the last action you took. Remove account details, personal paths and other private information before sharing diagnostics.
 
-This repository contains downloads and documentation. Source is maintained privately.
+[Release history](https://github.com/JPEG111/orbs-release/releases) &nbsp; · &nbsp; [Latest notes](https://github.com/JPEG111/orbs-release/releases/latest) &nbsp; · &nbsp; Built by [Skandar](https://github.com/JPEG111)
+
+<sub>This repository contains downloads and documentation. The application source is private.</sub>

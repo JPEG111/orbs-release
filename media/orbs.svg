@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Orbs for Windows</title>
+  <desc id="desc">The red Orbs emblem and a coral planet surrounded by luminous tracks. Review your queue and keep your place.</desc>
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="1" y2=".3">
+      <stop stop-color="#14141e"/><stop offset=".52" stop-color="#201727"/><stop offset="1" stop-color="#391b30"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fc3854" stop-opacity=".48"/><stop offset="1" stop-color="#ec2843" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coral" cx=".28" cy=".2" r=".89">
+      <stop stop-color="#ffdea2"/><stop offset=".27" stop-color="#ff7a66"/><stop offset=".57" stop-color="#eb304b"/>
+      <stop offset=".86" stop-color="#a51344"/><stop offset="1" stop-color="#521636"/>
+    </radialGradient>
+    <linearGradient id="trail" x1="0" y1=".5" x2=".95" y2=".6">
+      <stop stop-color="#ff4463"/><stop offset=".4" stop-color="#ffb5a1"/><stop offset=".63" stop-color="#fff5c9"/><stop offset="1" stop-color="#fb5270"/>
+    </linearGradient>
+    <linearGradient id="moon" x1=".2" y1="0" x2=".55" y2="1">
+      <stop stop-color="#fffaf2"/><stop offset=".47" stop-color="#e4dafd"/><stop offset="1" stop-color="#7767ae"/>
+    </linearGradient>
+    <clipPath id="sky"><rect width="1280" height="360" rx="26"/></clipPath>
+    <clipPath id="planet"><circle cx="922" cy="177" r="118"/></clipPath>
+  </defs>
+  <g clip-path="url(#sky)">
+    <rect width="1280" height="360" fill="url(#space)"/>
+    <ellipse cx="924" cy="184" rx="395" ry="321" fill="url(#glow)"/>
+    <g fill="#ffbbaf">
+      <circle cx="527" cy="173" r="2"/><circle cx="583" cy="80" r="3"/><circle cx="726" cy="39" r="2.5"/><circle cx="1087" cy="307" r="2.5"/>
+      <circle cx="1207" cy="53" r="1.8"/><circle cx="1009" cy="26" r="2.2"/><circle cx="1231" cy="191" r="2.3"/><circle cx="882" cy="339" r="2"/>
+      <circle cx="510" cy="312" r="1.7"/><circle cx="661" cy="169" r="1.8"/><circle cx="1186" cy="269" r="1.6"/>
+    </g>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <g transform="translate(94 74)">
+        <path d="M-12 23A26 26 0 1 1 12 23" stroke="#fd4258" fill="none" stroke-width="7"/>
+        <circle r="19" fill="none" stroke="#fff1ed" stroke-width="1.4"/>
+        <circle r="7" fill="#fd4258"/><circle cx="20" cy="-16" r="6.8" fill="#ff7277"/>
+      </g>
+      <text x="146" y="82" font-size="21" font-weight="700" letter-spacing="3.3" fill="#ffada5">WINDOWS 10 / 11</text>
+      <text x="58" y="217" font-size="133" font-weight="700" letter-spacing="-6" fill="#fff5f1">Orbs</text>
+      <text x="68" y="279" font-size="32" fill="#f3dfe4" letter-spacing="-.9">Your queue, at a glance.</text>
+    </g>
+    <g transform="rotate(-17 922 177)" fill="none">
+      <ellipse cx="922" cy="177" rx="386" ry="140" stroke="#ff9f91" stroke-width="1.5" opacity=".22"/>
+      <ellipse cx="922" cy="177" rx="292" ry="109" stroke="#de4769" stroke-width="2.5" opacity=".67"/>
+      <ellipse cx="922" cy="177" rx="245" ry="72" stroke="#ff877b" stroke-width="6" opacity=".7"/>
+    </g>
+    <circle cx="922" cy="177" r="118" fill="url(#coral)"/>
+    <g clip-path="url(#planet)" transform="rotate(-17 922 177)">
+      <path d="M780 136Q904 175 1082 110V133Q911 191 780 151Z" fill="#ffdfae" opacity=".16"/>
+      <path d="M780 179Q928 229 1082 144V188Q950 251 780 201Z" fill="#a90e3b" opacity=".3"/>
+      <path d="M780 211Q931 262 1082 194V212Q934 273 780 226Z" fill="#750f38" opacity=".35"/>
+      <path d="M780 119Q916 153 1082 98M780 132Q917 166 1082 106" stroke="#ffe39e" fill="none" stroke-width="3" opacity=".32"/>
+      <path d="M785 246Q932 294 1073 233" stroke="#fb304d" stroke-width="11" fill="none" opacity=".23"/>
+      <ellipse cx="953" cy="154" rx="23" ry="6" fill="#ffc48e" opacity=".38"/>
+    </g>
+    <path d="M677 177A245 72 0 0 0 1167 177" fill="none" stroke="url(#trail)" stroke-width="9" transform="rotate(-17 922 177)"/>
+    <circle cx="1133" cy="187" r="24" fill="url(#moon)"/>
+    <circle cx="698" cy="181" r="16" fill="url(#coral)"/>
+    <circle cx="1018" cy="262" r="9" fill="#ffa794"/>
+    <circle cx="1186" cy="74" r="11" fill="#fd4258"/>
+    <path d="M727 75l4 14 14 4-14 4-4 14-4-14-14-4 14-4zM605 212l3 9 9 3-9 3-3 9-3-9-9-3 9-3zM1189 213l6 17 17 6-17 5-6 18-5-18-18-5 18-6z" fill="#fff0d6"/>
+  </g>
+</svg>
